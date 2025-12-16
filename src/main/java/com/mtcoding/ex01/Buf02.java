@@ -12,7 +12,7 @@ public class Buf02 {
         //불편한점 : 글자 하나씩 입력(해결방법: 버퍼), 숫자를 문자로 캐스팅을 안해준다(해결방법: char로 캐스팅).
         //2. 배열을 가질 수 있고, 문자로 캐스팅 해줌.
         InputStreamReader ir = new InputStreamReader(in);
-        char[] buf = new char[3]; // 버퍼
+        char[] buf = new char[3]; // 고정 길이 버퍼
 
         try {
             ir.read(buf); // 키보드 입력 대기 (\n)

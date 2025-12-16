@@ -13,7 +13,7 @@ public class MyServer {
         ServerSocket ss = new ServerSocket(20000); // 포트 번호 지정
 
         //2. 소켓
-        System.out.println("[server] waiting");
+        System.out.println("[server] waiting..");
         Socket socket = ss.accept();
         System.out.println("[server] connected");
 
